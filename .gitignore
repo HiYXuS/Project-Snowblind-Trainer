@@ -1,0 +1,9 @@
+bin/
+obj/
+out/
+.vs/
+*.user
+*.exe
+!assets/**
+tools/IconGen/bin/
+tools/IconGen/obj/
